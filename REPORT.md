@@ -175,6 +175,8 @@ flowchart TD
 
 ### 데모 화면
 
+배포한 앱: https://menu-agent-team-hejesyeocjfb866rczkgxn.streamlit.app/
+
 `app.py`에서 기본 입력("4인 집들이, 새우 제외, 요리당 1시간 이내")을 실행한 화면이다. 워커 4명, 워커당 검색 상한 2번이며 검색 5번, 33,947 토큰, 다시 맡긴 요리는 없었다.
 
 ![워커별 지시와 결과](output/demo_workers.png)
