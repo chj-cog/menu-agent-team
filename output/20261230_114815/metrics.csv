@@ -1,0 +1,5 @@
+﻿input,run,system,dishes,problem_dishes,excluded,overtime,duplicate_main,source,no_result,dropped_sources,searches,tokens,seconds,error
+vegetarian,1,team,4,0,0,0,0,0,0,0,7,60105,53.9,
+vegetarian,1,single,2,1,1,0,0,0,0,0,3,18976,22.2,
+single_dish,1,team,1,0,0,0,0,0,0,0,1,6671,11.9,
+single_dish,1,single,1,0,0,0,0,0,0,0,1,6977,11.5,

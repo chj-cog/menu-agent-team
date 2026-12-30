@@ -1,0 +1,5 @@
+[
+  {"id": "party", "request": "4인 집들이, 새우 제외, 요리당 1시간 이내", "human_split": []},
+  {"id": "vegetarian", "request": "2인 저녁, 채식, 요리당 30분 이내", "human_split": []},
+  {"id": "single_dish", "request": "1인 점심, 김치찌개 하나", "human_split": []}
+]

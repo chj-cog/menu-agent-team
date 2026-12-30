@@ -1,0 +1,168 @@
+{
+  "request": "2인 저녁, 채식, 요리당 30분 이내",
+  "people": 2,
+  "max_minutes": 30,
+  "excluded": [],
+  "results": [
+    {
+      "idx": 0,
+      "recipe": {
+        "title": "두부 스테이크",
+        "main_ingredient": "두부",
+        "ingredients": [
+          {
+            "name": "두부",
+            "amount": "1/2모"
+          },
+          {
+            "name": "당근",
+            "amount": "1/8개"
+          },
+          {
+            "name": "양파",
+            "amount": "1/8개"
+          },
+          {
+            "name": "청피망",
+            "amount": "1/4개"
+          },
+          {
+            "name": "양송이버섯",
+            "amount": "2개"
+          },
+          {
+            "name": "달걀",
+            "amount": "1/2개"
+          },
+          {
+            "name": "밀가루",
+            "amount": "1큰술"
+          },
+          {
+            "name": "빵가루",
+            "amount": "1/4컵"
+          },
+          {
+            "name": "샐러드채소",
+            "amount": "적당량"
+          },
+          {
+            "name": "소금",
+            "amount": "약간"
+          },
+          {
+            "name": "후춧가루",
+            "amount": "약간"
+          },
+          {
+            "name": "식용유",
+            "amount": "약간"
+          },
+          {
+            "name": "간장",
+            "amount": "2 1/2큰술"
+          },
+          {
+            "name": "맛술",
+            "amount": "2 1/2큰술"
+          },
+          {
+            "name": "설탕",
+            "amount": "1/2큰술"
+          },
+          {
+            "name": "물엿",
+            "amount": "1/2큰술"
+          },
+          {
+            "name": "마늘",
+            "amount": "1쪽"
+          }
+        ],
+        "steps": [
+          "두부를 으깨 물기를 꼭 짠 뒤 소금과 후춧가루로 밑간한다.",
+          "당근·양파·청피망·양송이버섯을 곱게 다져 각각 볶고, 소금과 후춧가루로 간한다.",
+          "두부에 볶은 채소, 풀어 둔 달걀, 밀가루, 빵가루를 넣고 고루 섞은 뒤 둥근 스테이크 모양으로 빚는다.",
+          "팬에 식용유를 두르고 스테이크를 앞뒤로 노릇하게 굽는다.",
+          "간장·맛술·설탕·물엿·마늘·후춧가루를 냄비에 넣어 약불에서 소스 양이 반이 될 때까지 졸여 스테이크에 뿌린다."
+        ],
+        "minutes": 30,
+        "sources": [
+          "https://terms.naver.com/entry.naver?docId=1991277"
+        ],
+        "missing": "원 레시피가 4인분이어서 2인분으로 모든 재료를 절반으로 환산했다."
+      },
+      "found": [
+        "https://m.blog.naver.com/baby0817/223928607384",
+        "https://sangseek.com/communities/236421",
+        "https://sangseek.com/communities/236482",
+        "https://seasonish.tistory.com/1073",
+        "https://terms.naver.com/entry.naver?docId=1991277",
+        "https://today-storyy.tistory.com/35",
+        "https://twoslicesoftoast.tistory.com/entry/%EC%B1%84%EC%8B%9D-%EA%B0%90%EC%9E%90%ED%83%95-%EB%A0%88%EC%8B%9C%ED%94%BC",
+        "https://www.bitemybun.com/ko/%EC%B2%A0%ED%8C%90-%EA%B5%AC%EC%9D%B4-%EB%91%90%EB%B6%80-%EB%A0%88%EC%8B%9C%ED%94%BC",
+        "https://yji516.tistory.com/entry/%EB%91%90%EB%B6%80%EB%A5%BC-%EC%96%BC%EB%A6%AC%EB%A9%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%ED%9A%A8%EB%8A%A5%EA%B3%BC-%EC%A3%BC%EC%9D%98%EC%A0%90-%EC%96%BC%EB%A6%B0-%EB%91%90%EB%B6%80-%EC%9A%94%EB%A6%AC"
+      ],
+      "error": "",
+      "dropped": []
+    },
+    {
+      "idx": 1,
+      "recipe": {
+        "title": "비건 감자 웨지",
+        "main_ingredient": "감자",
+        "ingredients": [
+          {
+            "name": "감자",
+            "amount": "2개"
+          },
+          {
+            "name": "올리브유",
+            "amount": "1큰술"
+          },
+          {
+            "name": "소금",
+            "amount": "약간"
+          },
+          {
+            "name": "후추",
+            "amount": "약간"
+          },
+          {
+            "name": "파프리카가루",
+            "amount": "1/2작은술"
+          }
+        ],
+        "steps": [
+          "감자를 껍질째 웨지 모양으로 썬다.",
+          "감자에 올리브유·소금·후추·파프리카가루를 넣고 골고루 섞는다.",
+          "에어프라이어를 180℃로 예열한다.",
+          "감자를 넣고 15분 조리한 뒤, 바삭해질 때까지 5분 더 굽는다."
+        ],
+        "minutes": 25,
+        "sources": [
+          "https://today-storyy.tistory.com/35"
+        ],
+        "missing": "없음"
+      },
+      "found": [
+        "https://m.blog.naver.com/baby0817/223928607384",
+        "https://sangseek.com/communities/236421",
+        "https://sangseek.com/communities/236482",
+        "https://seasonish.tistory.com/1073",
+        "https://terms.naver.com/entry.naver?docId=1991277",
+        "https://today-storyy.tistory.com/35",
+        "https://twoslicesoftoast.tistory.com/entry/%EC%B1%84%EC%8B%9D-%EA%B0%90%EC%9E%90%ED%83%95-%EB%A0%88%EC%8B%9C%ED%94%BC",
+        "https://www.bitemybun.com/ko/%EC%B2%A0%ED%8C%90-%EA%B5%AC%EC%9D%B4-%EB%91%90%EB%B6%80-%EB%A0%88%EC%8B%9C%ED%94%BC",
+        "https://yji516.tistory.com/entry/%EB%91%90%EB%B6%80%EB%A5%BC-%EC%96%BC%EB%A6%AC%EB%A9%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%ED%9A%A8%EB%8A%A5%EA%B3%BC-%EC%A3%BC%EC%9D%98%EC%A0%90-%EC%96%BC%EB%A6%B0-%EB%91%90%EB%B6%80-%EC%9A%94%EB%A6%AC"
+      ],
+      "error": "",
+      "dropped": []
+    }
+  ],
+  "problems": [],
+  "report": "# 상차림: 2인 저녁, 채식, 요리당 30분 이내\n\n## 두부 스테이크 (30분, 2인)\n\n**재료**\n- 두부 1/2모\n- 당근 1/8개\n- 양파 1/8개\n- 청피망 1/4개\n- 양송이버섯 2개\n- 달걀 1/2개\n- 밀가루 1큰술\n- 빵가루 1/4컵\n- 샐러드채소 적당량\n- 소금 약간\n- 후춧가루 약간\n- 식용유 약간\n- 간장 2 1/2큰술\n- 맛술 2 1/2큰술\n- 설탕 1/2큰술\n- 물엿 1/2큰술\n- 마늘 1쪽\n\n**만들기**\n1. 두부를 으깨 물기를 꼭 짠 뒤 소금과 후춧가루로 밑간한다.\n2. 당근·양파·청피망·양송이버섯을 곱게 다져 각각 볶고, 소금과 후춧가루로 간한다.\n3. 두부에 볶은 채소, 풀어 둔 달걀, 밀가루, 빵가루를 넣고 고루 섞은 뒤 둥근 스테이크 모양으로 빚는다.\n4. 팬에 식용유를 두르고 스테이크를 앞뒤로 노릇하게 굽는다.\n5. 간장·맛술·설탕·물엿·마늘·후춧가루를 냄비에 넣어 약불에서 소스 양이 반이 될 때까지 졸여 스테이크에 뿌린다.\n\n**출처**\n- https://terms.naver.com/entry.naver?docId=1991277\n\n## 비건 감자 웨지 (25분, 2인)\n\n**재료**\n- 감자 2개\n- 올리브유 1큰술\n- 소금 약간\n- 후추 약간\n- 파프리카가루 1/2작은술\n\n**만들기**\n1. 감자를 껍질째 웨지 모양으로 썬다.\n2. 감자에 올리브유·소금·후추·파프리카가루를 넣고 골고루 섞는다.\n3. 에어프라이어를 180℃로 예열한다.\n4. 감자를 넣고 15분 조리한 뒤, 바삭해질 때까지 5분 더 굽는다.\n\n**출처**\n- https://today-storyy.tistory.com/35\n\n## 준비 순서\n1. 두부의 물기를 짜고 밑간한 뒤, 두부 스테이크에 넣을 당근·양파·청피망·양송이버섯을 다진다.\n2. 감자를 웨지 모양으로 썰어 올리브유·소금·후추·파프리카가루에 버무리고, 에어프라이어를 180℃로 예열한다.\n3. 팬에서 다진 채소를 각각 볶아 간한 뒤 두부·달걀·밀가루·빵가루와 섞어 스테이크 모양으로 빚는다.\n4. 감자 웨지를 에어프라이어에서 15분 굽는다. 그동안 간장·맛술·설탕·물엿·마늘·후춧가루로 소스를 끓여 반으로 졸인다.\n5. 감자를 뒤집어 5분 더 굽는 동안, 팬에 두부 스테이크를 올려 앞뒤로 노릇하게 굽는다.\n6. 감자 웨지를 담고, 구운 두부 스테이크에 졸인 소스를 뿌려 샐러드채소와 함께 낸다.\n\n## 장보기 목록\n- 간장: 2 1/2큰술 (두부 스테이크)\n- 감자: 2개 (비건 감자 웨지)\n- 달걀: 1/2개 (두부 스테이크)\n- 당근: 1/8개 (두부 스테이크)\n- 두부: 1/2모 (두부 스테이크)\n- 마늘: 1쪽 (두부 스테이크)\n- 맛술: 2 1/2큰술 (두부 스테이크)\n- 물엿: 1/2큰술 (두부 스테이크)\n- 밀가루: 1큰술 (두부 스테이크)\n- 빵가루: 1/4컵 (두부 스테이크)\n- 샐러드채소: 적당량 (두부 스테이크)\n- 설탕: 1/2큰술 (두부 스테이크)\n- 소금: 약간 (두부 스테이크), 약간 (비건 감자 웨지)\n- 식용유: 약간 (두부 스테이크)\n- 양송이버섯: 2개 (두부 스테이크)\n- 양파: 1/8개 (두부 스테이크)\n- 올리브유: 1큰술 (비건 감자 웨지)\n- 청피망: 1/4개 (두부 스테이크)\n- 파프리카가루: 1/2작은술 (비건 감자 웨지)\n- 후추: 약간 (두부 스테이크, 후춧가루), 약간 (비건 감자 웨지)",
+  "searches": 3,
+  "tokens": 18976,
+  "seconds": 22.2
+}

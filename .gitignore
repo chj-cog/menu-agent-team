@@ -1,0 +1,5 @@
+__pycache__/
+.env
+.streamlit/secrets.toml
+# 내 컴퓨터 전용 설정(localhost 로만 열기). 올리면 Streamlit Cloud 에서 앱이 뜨지 않는다
+.streamlit/config.toml
